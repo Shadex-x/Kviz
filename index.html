@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Kviz - Elektrotehničar Računara</title>
+    <meta name="description" content="Edukativni IT kviz za osmake i buduće elektrotehničare računara. Proverite znanje iz hardvera, programiranja, mreža i operativnih sistema.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="glass-panel screen active">
+            <h1>Kviz Znanja</h1>
+            <h2>Elektrotehničar Računara</h2>
+            <p>Proveri svoje znanje iz hardvera, programiranja, interneta i operativnih sistema!</p>
+            <div class="info-box">
+                <p>Očekuje te <strong>10 nasumičnih pitanja</strong>.</p>
+            </div>
+            <button id="start-btn" class="btn-primary">Započni Kviz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="glass-panel screen">
+            <div class="quiz-header">
+                <span id="question-progress">Pitanje 1/10</span>
+                <span id="score-display">Bodovi: 0</span>
+            </div>
+            
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text">Pitanje se učitava...</h2>
+            
+            <div id="options-container" class="options-grid">
+                <!-- Options will be dynamically injected here -->
+            </div>
+            
+            <div class="action-row">
+                <button id="next-btn" class="btn-secondary hidden">Sledeće pitanje <span class="arrow">→</span></button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="glass-panel screen">
+            <h2>Kviz Završen!</h2>
+            <div class="score-circle">
+                <span id="final-score">0/10</span>
+            </div>
+            <p id="result-message">Bravo!</p>
+            <button id="restart-btn" class="btn-primary">Igraj Ponovo</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
